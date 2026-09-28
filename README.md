@@ -34,9 +34,8 @@ inform smarter trading strategies.
   subset of traders take large positions during market fear, possibly buying the dip.
 
 ## Tools Used
-Python, pandas, numpy, matplotlib, seaborn, Jupyter Notebook (VS Code)
+Python, pandas, numpy, matplotlib, seaborn, EDA, Feature Engineering
 
 ## Files
 - `analysis.ipynb` — full analysis notebook
 - `data/` — raw datasets
-- `README.md` — this file
